@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0137-single-number-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0137-single-number-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0835-image-overlap](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0835-image-overlap) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0088-merge-sorted-array](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1096-brace-expansion-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0205-isomorphic-strings](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -170,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Prefix Sum
@@ -203,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -285,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
