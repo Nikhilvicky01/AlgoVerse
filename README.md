@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -345,4 +348,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
