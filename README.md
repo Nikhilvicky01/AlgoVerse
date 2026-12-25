@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0136-single-number](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0137-single-number-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -217,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
