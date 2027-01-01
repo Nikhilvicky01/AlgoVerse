@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Nikhilvicky01/75daysleetcodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -395,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Nikhilvicky01/AlgoVerse/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
